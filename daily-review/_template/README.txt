@@ -1,4 +1,4 @@
-TREVORTRADER DAILY REVIEW STANDARD
+TRADING JOURNAL DAILY REVIEW STANDARD
 
 For each trading day:
 
@@ -20,7 +20,7 @@ For each trading day:
 10. Maintain /daily-review/latest/ as the pointer to the
     newest verified Daily Review.
 11. Daily Review navigation should provide access to:
-    - TrevorTrader Home
+    - Trading Journal Home
     - All Reviews
     - Latest Review
 12. Publish ONLY after reconciliation is verified.
