@@ -1,6 +1,6 @@
-Trading Journal Public Website
+TrevorTrader Public Website
 
-This repository contains public-facing Trading Journal website files only.
+This repository contains public-facing TrevorTrader website files only.
 
 Current research focus: controlled paper validation of the Morning Panic research strategy and V1.1 observation/data-capture engine.
 
@@ -8,4 +8,4 @@ Daily reviews begin September 25, 2026. Older public daily-review pages were int
 
 Private trading code, API credentials, .env files, databases, and logs are not part of this repository.
 
-Publishing flow: verified daily review -> Git commit/push -> GitHub -> Porkbun -> Trading Journal.com
+Publishing flow: verified daily review -> Git commit/push -> GitHub -> Porkbun -> TrevorTrader.com

@@ -1,4 +1,4 @@
-/* Trading Journal · Evidence over time (simplified view)
+/* TrevorTrader · Evidence over time (simplified view)
    Reads data/evidence-history.json and draws one card per engine.
    Default view: account change, one plain summary line, a P&L-over-time chart,
    and a pending warning only when needed. The full evidence record sits in

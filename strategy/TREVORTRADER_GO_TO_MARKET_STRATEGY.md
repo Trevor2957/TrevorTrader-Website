@@ -1,4 +1,4 @@
-# Trading Journal Go-to-Market & Sales Strategy
+# TrevorTrader Go-to-Market & Sales Strategy
 
 **Version:** 2.0 (October 2026). Supersedes v1, the October 2026 working strategy.  
 **Status:** Working strategy for review. Not approved for launch.  
@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | Lead product | Momentum scanner | **Trade review and exit analytics**, entered through a **Free Exit Audit** of the customer's own broker export. Launches on broker-CSV metrics; MFE/MAE comes only once licensed market data exists |
 | Pricing | Scanner $19, Signals $49, Autopilot $99 | **Recap $15/month** and **Pro $29/month**; scanner, signals and Autopilot deferred behind explicit gates |
-| YouTube | Programming ideas | Trading Journal Academy plan with cadence, YPP thresholds from YouTube's official 2027 announcement (including the separate Shorts revenue-sharing requirement) and a monetization timeline that does not depend on ad revenue |
+| YouTube | Programming ideas | TrevorTrader Academy plan with cadence, YPP thresholds from YouTube's official 2027 announcement (including the separate Shorts revenue-sharing requirement) and a monetization timeline that does not depend on ad revenue |
 | Sales | General funnel | Founding-member offer, referrals, free trials, and acquisition, conversion and retention targets |
 | Advertising | Not covered | Test budgets, profitability requirements and stop rules |
 | Sponsorships | One paragraph | Eligibility, pricing methodology, FTC disclosures and editorial independence |
@@ -21,14 +21,14 @@
 
 ## 1. Positioning
 
-Trading Journal is two complementary businesses:
+TrevorTrader is two complementary businesses:
 
 1. **Software:** Tools that show active traders what actually happened in their own trades, especially at the exit, using their real broker records.
-2. **Media and education:** Trading Journal Academy on YouTube, built around the silver-and-blue Trading Journal BOT and its fully disclosed daily results.
+2. **Media and education:** TrevorTrader Academy on YouTube, built around the silver-and-blue TrevorTrader BOT and its fully disclosed daily results.
 
 **Why lead with exit analytics instead of a scanner:**
 
-- **The customer's own data is the evidence.** An exit audit analyzes the customer's real fills. We don't have to persuade anyone that our signals work, and nothing in the product depends on Trading Journal having a proven edge.
+- **The customer's own data is the evidence.** An exit audit analyzes the customer's real fills. We don't have to persuade anyone that our signals work, and nothing in the product depends on TrevorTrader having a proven edge.
 - **It reuses the BOT's own review discipline.** The Core research reviews every BOT trade from signal through entry, management and exit, and measures entry quality and exit-rule effects separately, so a favorable exit rule can't make a weak entry look good. Applying that same trade-level review to customers' trades is a product we can build and teach now. It isn't a claim that exits matter more than entries.
 - **Lower regulatory and operational risk.** Describing past trades is a different activity from recommending future ones (see §10). A scanner and signals bring market-data redistribution, latency and advice questions that an analytics product mostly avoids.
 - **A natural free entry point.** "Upload your broker export, see how your trades actually behave" is concrete, quick to deliver and easy to explain in a video. Broker data alone supports useful statistics from day one (§4.1).
@@ -65,7 +65,7 @@ Validate each segment with interviews and actual usage before expanding the prod
 
 The audit ships in two levels. **Level 1 needs only the broker CSV and is the launch product.** Level 2 adds metrics that need intraday market data, and launches only once licensed data is in place. No report shows an exit-efficiency score, MFE/MAE or a hypothetical exit unless the price data behind it exists and is licensed for the use.
 
-- **Input:** The customer uploads a CSV export of executed trades from a supported broker. Start with two or three brokers, chosen from interview demand. Trading Journal never asks for broker passwords, and no API connection is required at this stage.
+- **Input:** The customer uploads a CSV export of executed trades from a supported broker. Start with two or three brokers, chosen from interview demand. TrevorTrader never asks for broker passwords, and no API connection is required at this stage.
 - **Level 1 output (broker CSV only, at launch):** A one-time report on up to 90 days of trades:
   - Round trips rebuilt from individual fills, including partial fills and scale-ins and scale-outs
   - Win rate, average win and average loss, payoff ratio, profit factor, and net expectancy per trade after fees
@@ -87,8 +87,8 @@ The audit ships in two levels. **Level 1 needs only the broker CSV and is the la
 | Tier | Price | At launch (Level 1 data) | Added when Level 2 data is available |
 | --- | ---: | --- | --- |
 | **Free Exit Audit** | Free, one per customer | The one-time Level 1 report described above | Level 2 sections |
-| **Trading Journal Recap** | **$15/month** | Ongoing imports (weekly or daily), a personal weekly recap, trends in expectancy and exit behavior, a trade journal with tags and notes, and the full BOT daily-recap archive with its reconciled data | Exit-efficiency trends |
-| **Trading Journal Pro** | **$29/month** | Everything in Recap, plus breakdowns by setup and tag, multiple accounts, custom date-range comparisons, data export and priority support | Exit-rule lab: hypothetical tests of stop, target and trailing rules on the customer's own history |
+| **TrevorTrader Recap** | **$15/month** | Ongoing imports (weekly or daily), a personal weekly recap, trends in expectancy and exit behavior, a trade journal with tags and notes, and the full BOT daily-recap archive with its reconciled data | Exit-efficiency trends |
+| **TrevorTrader Pro** | **$29/month** | Everything in Recap, plus breakdowns by setup and tag, multiple accounts, custom date-range comparisons, data export and priority support | Exit-rule lab: hypothetical tests of stop, target and trailing rules on the customer's own history |
 
 - **These prices are hypotheses to test, not validated prices.** The test passes if at least **30% of paid customers choose Pro** and **monthly churn stays at or below 10%** over the first three billing cycles. If Pro uptake is under 15%, revisit what Pro includes before changing prices. Pro must be worth $29 on Level 1 features alone, because Level 2 may not arrive in the first 90 days.
 - **Annual plans:** Don't offer them until at least three months of retention data exist. Then test about two months free (for example, $150/year for Recap and $290/year for Pro).
@@ -104,7 +104,7 @@ The audit ships in two levels. **Level 1 needs only the broker CSV and is the la
 
 The website may keep a waitlist for these products, but must not describe them as available or imply results.
 
-## 5. Trading Journal Academy (YouTube)
+## 5. TrevorTrader Academy (YouTube)
 
 ### 5.1 Role
 
@@ -170,13 +170,13 @@ Every 30 days, review topics by retention and click-through. Drop formats that a
 
 ### 6.1 Funnel
 
-**YouTube / search / referrals → Trading Journal.com → Free Exit Audit → email follow-up → 14-day Recap trial → Recap or Pro subscription → referrals.**
+**YouTube / search / referrals → TrevorTrader.com → Free Exit Audit → email follow-up → 14-day Recap trial → Recap or Pro subscription → referrals.**
 
 ### 6.2 Offers
 
 - **Founding members:** The first **100 paying customers** lock in **$10/month for Recap or $19/month for Pro** for as long as they stay continuously subscribed. In return, they're invited to a monthly feedback call and get early access to new features. Close the offer publicly at 100 members or 90 days after launch, whichever comes first, and don't extend it to manufacture urgency.
 - **Free trial:** Recap and Pro each come with a **14-day trial** after the Free Exit Audit. Test card-required against no-card trials once there's enough volume (about 200 trials per arm). Send a reminder 3 days before the first charge, and make cancellation possible online in one step.
-- **Referrals:** A paying customer who refers a new paying customer gets **one free month**, and the new customer gets **one free month** after their first paid month. Start with credits, not cash. Because rewards are a material connection under FTC rules, anyone who promotes Trading Journal for a referral reward must disclose it (§8.3). Don't use referral leaderboards or reward people for posting performance.
+- **Referrals:** A paying customer who refers a new paying customer gets **one free month**, and the new customer gets **one free month** after their first paid month. Start with credits, not cash. Because rewards are a material connection under FTC rules, anyone who promotes TrevorTrader for a referral reward must disclose it (§8.3). Don't use referral leaderboards or reward people for posting performance.
 - **No discounting beyond these offers** in the first 90 days, so the price test stays clean.
 
 ### 6.3 Customer acquisition
@@ -184,7 +184,7 @@ Every 30 days, review topics by retention and click-through. Drop formats that a
 | Channel | Role | First 90 days |
 | --- | --- | --- |
 | Academy (YouTube) | Primary, organic | Daily recaps, plus Exit School episodes that end with a call to run an audit |
-| Search / website | Organic | Exit-analytics guides ("what is MFE/MAE," "how to calculate give-back") on Trading Journal.com |
+| Search / website | Organic | Exit-analytics guides ("what is MFE/MAE," "how to calculate give-back") on TrevorTrader.com |
 | Communities | Organic, founder-led | Helpful posts and free audits in trading communities, within each community's self-promotion rules |
 | Founder sales | Direct | 20+ customer interviews and personally delivered audits |
 | Paid ads | Controlled test | Only after organic conversion data exists (§7) |
@@ -292,7 +292,7 @@ Google Ads and Meta both restrict financial-services ads, and may require advert
 
 ### 8.1 Eligibility
 
-Trading Journal will **consider** sponsors that meet all of these:
+TrevorTrader will **consider** sponsors that meet all of these:
 
 - Product relevant to traders or learners: brokers, journaling and charting tools, data vendors, education platforms, tax tools for traders, hardware and software
 - Brokers and financial firms properly registered with relevant regulators (for example, FINRA/SIPC membership for U.S. broker-dealers)
@@ -300,7 +300,7 @@ Trading Journal will **consider** sponsors that meet all of these:
 - We can test the product ourselves before agreeing to promote it
 - Accept the editorial-independence terms in §8.4 in writing
 
-Trading Journal will **not accept**:
+TrevorTrader will **not accept**:
 
 - Signal-selling or copy-trading groups, "trading bots" sold with performance claims, or managed-account offers
 - Unregistered securities or tokens, offshore or unregulated brokers, and leveraged products marketed to beginners without proper risk disclosure
@@ -337,9 +337,9 @@ Every sponsorship contract states:
 
 1. The sponsor has **no review, approval or influence** over trading results, BOT decisions, recap content or the evidence dashboard.
 2. The sponsor may check **factual claims about its own product** in the sponsored segment only.
-3. Trading Journal may **criticize** the sponsor's product in non-sponsored content, and will disclose the past relationship when doing so.
-4. Trading Journal may decline or end a sponsorship if it conflicts with the evidence commitments (§2).
-5. A public **sponsors and affiliations page** on Trading Journal.com lists current and past sponsors, affiliate relationships and any broker or data-vendor relationships.
+3. TrevorTrader may **criticize** the sponsor's product in non-sponsored content, and will disclose the past relationship when doing so.
+4. TrevorTrader may decline or end a sponsorship if it conflicts with the evidence commitments (§2).
+5. A public **sponsors and affiliations page** on TrevorTrader.com lists current and past sponsors, affiliate relationships and any broker or data-vendor relationships.
 
 ## 9. 30/60/90-day roadmap
 
@@ -457,4 +457,4 @@ These figures are before processing fees, data licenses, hosting, support, refun
 
 ---
 
-*Working strategy. Revenue, conversion and audience figures are hypotheses and scenarios, not projections or guarantees. Trading Journal provides education and trade analytics, not investment advice. Trading involves substantial risk, including loss of capital. Past performance, real or hypothetical, does not guarantee future results.*
+*Working strategy. Revenue, conversion and audience figures are hypotheses and scenarios, not projections or guarantees. TrevorTrader provides education and trade analytics, not investment advice. Trading involves substantial risk, including loss of capital. Past performance, real or hypothetical, does not guarantee future results.*
