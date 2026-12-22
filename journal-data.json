@@ -3,8 +3,17 @@
   "startingCapital": 9000,
   "dailyTargetMinPercent": 0.75,
   "dailyTargetMaxPercent": 2,
-  "records": [],
+  "records": [
+    {
+      "date": "2026-12-22",
+      "etf": "INTW, TSLL",
+      "netTradePnl": 186.28,
+      "pnlEstimated": true,
+      "cashFlow": 0,
+      "note": "Estimated from the displayed filled order totals: INTW +$28.97 and TSLL +$157.31. The account closing value and complete fees/tax reconciliation were not provided."
+    }
+  ],
   "millionGoal": 1000000,
   "compoundedDailyTargetPercent": 1,
-  "projectionStartDate": "2026-12-22"
+  "projectionStartDate": "2026-12-18"
 }
