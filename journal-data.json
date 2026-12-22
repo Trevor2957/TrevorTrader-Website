@@ -1,0 +1,7 @@
+{
+  "currency": "USD",
+  "startingCapital": 9000,
+  "dailyTargetMinPercent": 0.75,
+  "dailyTargetMaxPercent": 2,
+  "records": []
+}
