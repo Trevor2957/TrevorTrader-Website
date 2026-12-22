@@ -75,9 +75,22 @@ header,.results,.youtube{padding-left:24px;padding-right:24px}
     <div class="chart" id="chart"><p class="readout">Loading results…</p></div>
     <p class="readout" id="readout" aria-live="polite"></p>
   </section>
-  <figure class="youtube">
-    <img src="assets/trevortrader-youtube-coming-soon.png" width="2103" height="748" loading="lazy" alt="TrevorTrader YouTube · Coming Soon">
-  </figure>
+  <section class="content" aria-label="Trading research and tools">
+    <h2>A paper-trading record you can inspect</h2>
+    <p>TrevorTrader documents simulated strategy experiments, completed trades, losses, and the limits of the data. The current Simple 3 summary is a small paper sample: nine trades across two sessions, with gross results shown before fees. It is not evidence that the strategy is profitable.</p>
+    <div class="content-grid">
+      <a class="content-card" href="daily-review/"><strong>Daily trade reviews</strong><span>See published sessions, trade-level records, and reconciliation notes.</span></a>
+      <a class="content-card" href="research/"><strong>Rules and audit archive</strong><span>Review strategy definitions, risk limits, and how records are checked.</span></a>
+      <a class="content-card" href="options-risk-calculator.html"><strong>Options risk calculator</strong><span>Estimate contract count from a planned premium stop and a dollar risk limit.</span></a>
+    </div>
+    <div class="content-section">
+      <h2>Why simulated results need context</h2>
+      <p>Paper orders can fill differently from real orders. A simulator may not reproduce bid–ask spreads, partial fills, queue position, latency, market impact, or the discipline required when real money is at risk. Fees are not included in the headline figures here. A short sample can look unusually good or bad by chance.</p>
+      <p>TrevorTrader does not sell signals, recommend securities, or promise returns. Every performance figure should be read with its date range, trade count, strategy version, and gross-versus-net basis.</p>
+      <p><a href="about.html">How this project works</a> · <a href="disclosures.html">Risk and result disclosures</a> · <a href="privacy.html">Privacy</a></p>
+    </div>
+    <p class="disclosure">For research and education only. All results shown here are simulated and may not reflect real trading. Past or simulated results do not predict future returns.</p>
+  </section>
   <footer>
     <p>Simulated trading · Fees pending · Past results do not predict future returns.</p>
     <p id="evidence-note">Graph starts at $0 on October 26. Earlier results are retained.</p>
