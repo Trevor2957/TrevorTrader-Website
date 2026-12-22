@@ -3,5 +3,7 @@
   "startingCapital": 9000,
   "dailyTargetMinPercent": 0.75,
   "dailyTargetMaxPercent": 2,
-  "records": []
+  "records": [],
+  "millionGoal": 1000000,
+  "compoundedDailyTargetPercent": 1
 }
