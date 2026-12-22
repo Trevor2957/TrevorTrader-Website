@@ -18,21 +18,16 @@
 <main class="wrap">
 <section class="cards" aria-label="Challenge details">
 <article class="card"><small>Reported start · December 18, 2026</small><strong>$9,000.00</strong><p>Starting balance for the challenge.</p></article>
-<article class="card"><small>Latest reported balance · December 22, 2026</small><strong id="current-balance">$9,968.05</strong><p>Balance snapshot; not independently verified.</p></article>
-<article class="card"><small>Reported gain since start</small><strong id="cumulative-change">+$968.05</strong><p><span id="cumulative-percent">+10.76%</span> by reported balances.</p></article><article class="card"><small>Challenge goal</small><strong>$1,000,000</strong><p>Target within two years. No outcome is promised.</p></article>
+<article class="card"><small>Latest reported balance · December 22, 2026</small><strong id="current-balance">$9,680.05</strong><p>Balance snapshot; not independently verified.</p></article>
+<article class="card"><small>Return since December 18</small><strong id="cumulative-percent">+7.56%</strong><p><span id="cumulative-change">+$680.05</span> in reported balance.</p></article><article class="card"><small>Challenge goal</small><strong>$1,000,000</strong><p>Target within two years. No outcome is promised.</p></article>
 </section>
 <section class="panel" id="progress" aria-labelledby="progress-title">
 <h2 id="progress-title">Balance over time</h2>
 <p class="muted">Reported challenge balances from December 18, 2026 forward.</p>
-<div class="balance-line"><strong id="current-balance-large">$9,968.05</strong><span id="current-date">Latest point: December 22, 2026</span></div>
+<div class="balance-line"><strong id="current-balance-large">$9,680.05</strong><span id="current-date">Latest point: December 22, 2026</span></div>
 <div class="chart-wrap"><svg id="balance-chart" class="chart" viewBox="0 0 900 330" role="img" aria-label="Reported account balance chart"></svg></div>
 <p class="chart-note" id="chart-note">Only dated balances supplied for the challenge are shown. Intermediate values are not estimated.</p>
 <p class="status">The gain is calculated from the starting and latest reported balances. Balance movement is not independently verified trading profit; deposits, withdrawals, open positions, fees, and timing can affect comparisons.</p>
-</section>
-<section class="panel" aria-labelledby="monthly-title">
-<h2 id="monthly-title">Monthly return snapshot</h2>
-<div class="metric"><span>Reported 1-month cumulative pre-tax account return · as of December 21, 2026</span><strong>+24.36%</strong></div>
-<p class="fine">This screenshot-reported one-month figure covers a period that began before the challenge’s December 18 start. It is shown separately and is not the challenge’s cumulative return. Figures are not independently audited.</p>
 </section>
 <section class="panel">
 <h2>How the journal works</h2>
@@ -44,7 +39,7 @@
 <footer class="footer"><div class="foot-inner"><div>© 2026 TrevorTrader · Leveraged ETF challenge</div><div><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/disclosures.html">Disclosures</a></div></div></footer>
 <script>
 (function(){
-const formatMoney=v=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v);
+const formatMoney=v=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2}).format(v);
 const shortDate=s=>new Date(s+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric'});
 const longDate=s=>new Date(s+'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 function svgNode(tag,attrs,text){const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))n.setAttribute(k,String(v));if(text)n.textContent=text;return n;}
