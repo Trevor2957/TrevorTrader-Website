@@ -20,6 +20,11 @@
       "date": "2026-12-23",
       "balance": 10048.62,
       "source": "user-reported account balance"
+    },
+    {
+      "date": "2026-12-28",
+      "balance": 9983.26,
+      "source": "user-provided balance screenshot"
     }
   ],
   "monthlyReturnSnapshot": {
@@ -28,5 +33,23 @@
     "asOf": "2026-12-21",
     "source": "screenshot-reported",
     "note": "This measurement window began before the challenge start date and is not the challenge-period return."
+  },
+  "latestTradeSnapshot": {
+    "date": "2026-12-28",
+    "source": "user-provided filled order amounts",
+    "trades": [
+      {
+        "symbol": "NVDL",
+        "shares": 850,
+        "buyAmount": 9677.25,
+        "sellAmount": 9770.54
+      },
+      {
+        "symbol": "INTW",
+        "shares": 40,
+        "buyAmount": 196.4,
+        "sellAmount": 204
+      }
+    ]
   }
 }
