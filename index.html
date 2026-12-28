@@ -25,11 +25,12 @@
 <h2 id="progress-title">Balance over time</h2>
 <p class="muted">Reported challenge balances from December 18, 2026 forward.</p>
 <div class="balance-line"><strong id="current-balance-large">$9,983.26</strong><span id="current-date">Latest point: December 28, 2026</span></div>
-<div class="chart-wrap"><svg id="balance-chart" class="chart" viewBox="0 0 520 185" role="img" aria-label="Reported balance rose from $9,000.00 on December 18 to $9,983.26 on December 22, 2026"><g fill="none" stroke="#dbe2e7" stroke-dasharray="4 5"><path d="M82 18H504 M82 62H504 M82 105H504 M82 149H504"/></g>
-<g class="axis-label" text-anchor="end"><text x="74" y="23">$11,000</text><text x="74" y="67">$10,000</text><text x="74" y="110">$9,000</text><text x="74" y="154">$8,000</text></g>
-<path d="M82 105.33L504 62.92" fill="none" stroke="#1688cc" stroke-width="4" stroke-linecap="round"/>
-<g fill="#fff" stroke="#075e93" stroke-width="3"><circle cx="82" cy="105.33" r="5"><title>December 18, 2026 · $9,000.00</title></circle><circle cx="504" cy="62.92" r="5"><title>December 22, 2026 · $9,983.26</title></circle></g>
-<text x="82" y="174" class="date-label">Dec 18</text><text x="504" y="174" text-anchor="end" class="date-label">Dec 22</text></svg></div>
+<div class="chart-wrap"><svg id="balance-chart" class="chart" viewBox="0 0 520 185" role="img" aria-label="Reported balances from December 18 to December 28, 2026">
+<g stroke="#dbe2e7" stroke-dasharray="4 5"><path d="M82 149H504"/><path d="M82 105.33333333333334H504"/><path d="M82 61.66666666666667H504"/><path d="M82 18H504"/></g>
+<g class="axis-label" text-anchor="end"><text x="74" y="154">$8,000</text><text x="74" y="110.33333333333334">$9,333</text><text x="74" y="66.66666666666667">$10,667</text><text x="74" y="23">$12,000</text></g>
+<polyline points="82,116.25 222.67,84.55 363.33,81.91 504,84.05" fill="none" stroke="#1688cc" stroke-width="4" stroke-linecap="round"/>
+<g fill="#fff" stroke="#075e93" stroke-width="3"><circle cx="82" cy="116.25" r="5"><title>December 18, 2026 · $9,000.00</title></circle><circle cx="222.67" cy="84.55" r="5"><title>December 22, 2026 · $9,968.05</title></circle><circle cx="363.33" cy="81.91" r="5"><title>December 23, 2026 · $10,048.62</title></circle><circle cx="504" cy="84.05" r="5"><title>December 28, 2026 · $9,983.26</title></circle></g>
+<text x="82" y="174" class="date-label">Dec 18</text><text x="504" y="174" text-anchor="end" class="date-label">Dec 28</text></svg></div>
 <p class="chart-note" id="chart-note">Only dated balances supplied for the challenge are shown. Intermediate values are not estimated.</p>
 <p class="status">The gain is calculated from the starting and latest reported balances. Balance movement is not independently verified trading profit; deposits, withdrawals, open positions, fees, and timing can affect comparisons.</p>
 </section>
@@ -50,7 +51,7 @@
 <article class="scenario-card"><h3>Target</h3><div class="scenario-rate">1.00% per trading day</div><strong class="scenario-value">$760,205</strong><div class="scenario-result">$239,795 below the $1M goal</div></article>
 <article class="scenario-card featured"><h3>Stretch</h3><div class="scenario-rate">1.20% per trading day</div><strong class="scenario-value">$1,592,594</strong><div class="scenario-result">$592,594 above the $1M goal</div></article>
 </div>
-<div class="callout"><strong>Model assumptions:</strong> Starts from the reported $9,983.26 balance on December 22, 2026; compounds the stated rate on the full balance each trading day; assumes 19 monthly $1,000 contributions from January 2027 through July 2028; and projects through July 30, 2028 using the July 28 market close, the final trading session before that date (401 trading sessions).</div>
+<div class="callout"><strong>Model assumptions:</strong> Uses a hypothetical $9,979.05 starting balance on December 22, 2026; compounds the stated rate on the full balance each trading day; assumes 19 monthly $1,000 contributions from January 2027 through July 2028; and projects through July 30, 2028 using the July 28 market close, the final trading session before that date (401 trading sessions).</div>
 <p class="status">These are hypothetical scenarios, not actual results or forecasts. They do not account for losing days, fees, taxes, withdrawals, or changes in trading conditions. The $1M figure is the challenge goal; only the 1.20% scenario exceeds it under these assumptions.</p>
 </section>
 <section class="panel" id="trading-universe">
